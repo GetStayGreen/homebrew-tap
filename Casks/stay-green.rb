@@ -1,6 +1,6 @@
 cask "stay-green" do
-  version "1.2.0"
-  sha256 "7686e8e10329fcc98bc2ebd52fe1b2527d60143086a9c534818820b22330587a"
+  version "1.2.1"
+  sha256 "4ad66f7e831a26d992f30a72e3ae0db7a5afd7ab7cfc21bd3035ecee642ed2b9"
 
   url "https://github.com/GetStayGreen/staygreen/releases/download/v#{version}/StayGreen-#{version}.dmg"
   name "Stay Green"
